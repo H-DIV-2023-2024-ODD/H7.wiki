@@ -7,7 +7,7 @@ College canteen is in need of cup crushing machine so that it crushes the cup, w
 |Sl no|Questions|Answers|Objective|Constraint|Functions|
 |-----|---------|-------|---------|----------|---------|
 |1|Should the machine be automatic or semiautomatic?|semiautomatic|yes|-|-|
-|2|What does the machine cost?|within 2000|-|-|yes|
+|2|What does the machine cost?|within 2000|-|yes|-|
 |3|What is the weight of the machine?|less than 2kg|-|yes|-|
 |4|Machine should be fixed or portable?|portable|yes|-|-|
 |5|What is the material of the cup?|paper cup|-|-|yes|
