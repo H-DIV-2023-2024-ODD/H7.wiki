@@ -11,6 +11,7 @@
 |7|Waste management|
 |8|Signal when the process is completed|
 ## 2.2 Function tree
+![function tree](https://github.com/H-DIV-2023-2024-ODD/H7/assets/146105295/1fd4df53-19d1-4b0e-ad55-ddb87408f417)
 ## 2.4 Sub Systems Identified
 1.Cup handling unit
 
