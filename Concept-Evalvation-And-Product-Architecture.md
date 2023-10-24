@@ -20,3 +20,6 @@
 |Score(+)||5+4+6=15|3+5+4+6=18|+5|
 |Score(-)||0|0|-6-9=-15|
 |Total||+15|+18|-10|
+# Justification for the Score given
+## Design 
+
