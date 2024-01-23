@@ -1,7 +1,7 @@
 # Introduction to team members
 ## Group number-7
 Name-Aditya Naik
-Mentor name-Vijya Rayar
+Mentor name-Vijay Rayar
 Project name-Cup crushing machine
 |Sl no|Name|Address|Hobbies|Photo|
 |-----|----|-------|-------|-----|
